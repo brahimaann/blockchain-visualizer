@@ -1,2 +1,30 @@
+# Python
 .venv/
+venv/
+env/
 __pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.buildozer/
+.dist/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints
+
+# Qt / PySide
+*.qmlc
+*.jsc
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node (if any)
+node_modules/
